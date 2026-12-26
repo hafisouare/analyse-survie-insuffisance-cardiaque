@@ -31,6 +31,14 @@ Décrire la survie après une hospitalisation et identifier les facteurs associ�
 - Seulement 9 patients avec un cancer métastatique
 - Modèle non validé sur d'autres données
 
+## Conclusion
+L'âge et le cancer métastatique sont les facteurs les plus nettement associés au décès. La pneumonie, la cardiopathie ischémique, les rendez-vous manqués et la durée de séjour sont aussi associés à un risque plus élevé.
+
+À âge et autres facteurs égaux, les femmes ont un risque de décès plus faible que les hommes. Cette différence n'apparaît pas avec le test du log-rank, car les femmes sont plus âgées dans cet échantillon : cela montre l'intérêt d'un modèle multivarié.
+
+Le modèle final est simple (7 prédicteurs) et a une discrimination correcte (concordance = 0,70). Il devrait être validé sur d'autres données avant toute utilisation.
+
+
 ## Outils
 R : survival, ggplot2, survminer, ggfortify
 
